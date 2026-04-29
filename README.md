@@ -27,7 +27,7 @@ MEDDICC from day one, but not mechanically. I use it as a thinking tool — to m
 
 ## Why I'm on GitHub
 
-Not to write code — I'll be honest about that. I'm here because the best enterprise buyers in High Tech live here, the tools I sell live here, and I believe a seller who can speak this language even a little builds more trust than one who can't. I've pinned a few resources I've built and used in real deals — take anything useful.
+Not to write code, I'll be honest. I'm here because the best enterprise buyers in High Tech live here, the tools I sell live here, and I believe a seller who can speak this language even a little builds more trust than one who can't. I've pinned a few resources I've built and used in real deals — take anything useful.
 
 ---
 
